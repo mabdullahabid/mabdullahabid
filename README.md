@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🔭 Currently working at [CoreStory](https://corestory.ai/) while leading all things tech at [Autonomous](https://autonomoustech.ca).
+🔭 Currently working at [CoreStory](https://corestory.ai/) while leading all things tech at [Autonomous](https://autonomoustech.ca) and [Memox](https://memox.io).
